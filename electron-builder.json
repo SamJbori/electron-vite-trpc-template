@@ -1,0 +1,13 @@
+{
+  "appId": "io.jbori.retail.app",
+  "files": ["dist-electron", "dist-react"],
+  "extraResources": ["dist-electron/preload.cjs"],
+  "icon": "./templateIcon.png",
+
+  "linux": {
+    "target": "AppImage"
+  },
+  "win": {
+    "target": ["portable", "msi"]
+  }
+}
